@@ -142,8 +142,6 @@ alt="GitHub Contribution Streak"
   💌 Feel free to reach out, connect and collaborate!
 </p>
 
-
-
 <div align="center">
   <img src="assets/purple-divider.png"
        width="85%"
